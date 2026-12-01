@@ -40,6 +40,13 @@ Investment", via `hideTimeline: true` on the `standard` tier. A late visitor sho
 never be anchored on a discount they can no longer get. August through December keep
 the strip, because the higher prices still ahead do the urgency work.
 
+Within the strip, a tier whose deadline has passed is hidden completely (CSS
+`.mastery-price-tier.past { display: none }`), for the same reason: a visitor should
+never see a cheaper price they missed. Chris asked for this on 1 Dec 2026, replacing
+the old greyed-out, struck-through card. The tier on sale now is drawn larger and
+lifted (flex 1.6, bigger price, dark outline and glow); tiers still to come stay small
+and muted. Do not bring past tiers back.
+
 From 1 Feb 2027 the section switches itself to a closed state and all CTAs point at
 the waitlist (`tally.so/r/dWl7qd`).
 

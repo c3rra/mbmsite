@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261003h">
+    <link rel="stylesheet" href="styles.css?v=20261201a">
     <link rel="icon" type="image/png" href="/favicon.png">
 </head>
 <body data-gtm="GTM-TBKWRFGD">
@@ -346,6 +346,10 @@
       link on this page are all driven by the NMP_PRICING config in the script at the
       bottom of this file. Deadlines pass on their own: nothing here needs editing or
       committing when Super Early Bird turns into Early Bird, and so on.
+
+      Tiers whose deadline has passed are hidden entirely (CSS: .mastery-price-tier.past),
+      so a visitor never sees a cheaper price they missed. The tier on sale now is
+      drawn larger than the ones still to come.
 
       Do NOT hand-edit the price or the Stripe link in the markup below. Change the
       config instead, and it updates everywhere at once. The hard-coded values here
