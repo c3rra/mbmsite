@@ -84,6 +84,7 @@ window.MBM_TESTIMONIALS = [
   {
     id: 'gina',
     name: 'Gina Sapién',
+    role: 'Founder & LinkedIn Creator',
     photo: 'images/gina-sapien.jpg',
     quote: 'After working with Chris **my subscribers grew in their hundreds**, my click rate & open rate also dramatically increased.',
     tags: ['wall', 'strategy', 'creator'],
@@ -93,6 +94,7 @@ window.MBM_TESTIMONIALS = [
   {
     id: 'gabby',
     name: 'Gabby',
+    role: 'Founder',
     quote: "He's someone who listens before he speaks, and every recommendation he gave was **100% tailored to my business.**",
     photo: 'images/gabby.jpg',
     tags: ['wall', 'strategy'],
@@ -102,6 +104,7 @@ window.MBM_TESTIMONIALS = [
   {
     id: 'kieren',
     name: 'Kieren',
+    role: 'Online Business Owner',
     quote: 'He did a thorough teardown of our welcome sequence and provided actionable tips that **helped improve our click-through rate.**',
     photo: 'images/kieren.jpg',
     tags: ['wall', 'strategy'],
