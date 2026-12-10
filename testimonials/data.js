@@ -76,6 +76,7 @@ window.MBM_TESTIMONIALS = [
     name: 'Robin Steyvers',
     role: 'Audience Manager',
     quote: "This is the most value I've gotten from any email session. I've followed courses and webinars from the 'gurus' before, but this is the only time I've spoken to someone and **come away with something actionable.**",
+    photo: 'images/robin-steyvers.jpg',
     tags: ['wall', 'strategy'],
     status: 'live',
     source: 'mbm-landers case-studies.md, reworded with Robin\'s permission (Aug 2026)'
@@ -100,6 +101,7 @@ window.MBM_TESTIMONIALS = [
     id: 'gabby',
     name: 'Gabby',
     quote: 'Every recommendation he gave was **100% tailored to my business.**',
+    photo: 'images/gabby.jpg',
     tags: ['wall', 'strategy'],
     status: 'live',
     source: 'testimonial.to wall'
@@ -108,6 +110,7 @@ window.MBM_TESTIMONIALS = [
     id: 'kieren',
     name: 'Kieren',
     quote: 'He did a **thorough teardown of our welcome sequence** and provided actionable tips that helped improve our click-through rate.',
+    photo: 'images/kieren.jpg',
     tags: ['wall', 'strategy'],
     status: 'live',
     source: 'testimonial.to wall'
@@ -136,6 +139,7 @@ window.MBM_TESTIMONIALS = [
   {
     id: 'ryan',
     name: 'Ryan',
+    role: 'Travel Creator',
     quote: "Within just the first week, you'll realise the amount of value you're going to get from NMP. It's going to **unlock ideas you didn't even know existed.**",
     tags: ['nmp'],
     status: 'live',
@@ -144,6 +148,7 @@ window.MBM_TESTIMONIALS = [
   {
     id: 'josefine',
     name: 'Josefine',
+    role: 'Blogger',
     quote: 'During NMP, **I landed a paid sponsorship.**',
     tags: ['nmp'],
     status: 'live',
@@ -152,6 +157,7 @@ window.MBM_TESTIMONIALS = [
   {
     id: 'sara',
     name: 'Sara',
+    role: 'Travel Creator',
     quote: "We'd learned about email on some other courses, but **NMP showed us why a lot of what we'd been doing wasn't actually working**. It's a completely different approach, and **we're leaving with zero questions** for the first time.",
     tags: ['nmp'],
     status: 'live',
@@ -160,6 +166,7 @@ window.MBM_TESTIMONIALS = [
   {
     id: 'dan',
     name: 'Dan',
+    role: 'Blogger',
     quote: "It isn't just the newsletter learnings, the **discussions and networking are just as valuable.**",
     tags: ['nmp'],
     status: 'live',
@@ -168,6 +175,7 @@ window.MBM_TESTIMONIALS = [
   {
     id: 'caroline',
     name: 'Caroline',
+    role: 'Professional Writer & Content Creator',
     quote: "I went in without a monetised newsletter and came out without significant revenue either, **and I still think it was more than worth it. I'm a lot more prepared to monetise now, and I'm putting together a much better product than I was before.**",
     tags: ['nmp'],
     status: 'live',
@@ -178,13 +186,13 @@ window.MBM_TESTIMONIALS = [
 
   {
     id: 'christian-fleck',
-    name: 'Christian Fleck',
+    name: 'Christian',
     role: 'Podcaster, Creator, Entrepreneur',
-    quote: "I was very sceptical at first. I was thinking of creating an AI, training it and telling it to show me what to do. **But it doesn't have taste. If you want to stand out, you have to have taste.** We started to create a newsletter value proposition from scratch, implemented it, and **immediately drove signups.**",
-    // photo: 'images/christian-fleck.jpg',  (approved; add once the file is in /images)
+    quote: "I was sceptical at first. I was thinking of creating an AI, training it and telling it to show me what to do. **But it doesn't have taste. If you want to stand out, you have to have taste.** We started to create a newsletter value proposition from scratch, implemented it, and **immediately drove signups.**",
+    photo: 'images/christian-fleck.jpg',
     tags: ['wall', 'nmp', 'creator'],
     status: 'live',
-    source: 'approved by Christian, 9 Oct 2026 (mbm-landers case-studies.md)'
+    source: 'Christian Fleck, approved 9 Oct 2026; "very" removed by Chris 10 Dec 2026'
   },
   // ---- Waiting on wording (hidden until status is "live") ----------------
 

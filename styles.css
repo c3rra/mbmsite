@@ -1344,6 +1344,11 @@ body::before {
     display: inline;
 }
 
+.nmp-byline-role {
+    font-style: italic;
+    font-weight: 400;
+}
+
 /* About text card wrapper */
 .mastery-about-card {
     background: rgba(255, 255, 255, 0.6);
