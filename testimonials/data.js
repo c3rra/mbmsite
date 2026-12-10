@@ -84,7 +84,7 @@ window.MBM_TESTIMONIALS = [
   {
     id: 'steve',
     name: 'Steve',
-    quote: "I found my strategy call with Chris genuinely helpful. It was **packed with practical insights I can start applying straight away.** Just focused, actionable advice. I left the session feeling clearer about my direction and excited to test a few key recommendations.",
+    quote: "I found my strategy call with Chris genuinely helpful. It was **packed with practical insights I can start applying straight away.**",
     tags: ['wall', 'strategy'],
     status: 'live',
     source: 'testimonial.to wall'
@@ -100,7 +100,7 @@ window.MBM_TESTIMONIALS = [
   {
     id: 'gabby',
     name: 'Gabby',
-    quote: 'Every recommendation he gave was **100% tailored to my business.**',
+    quote: "He's someone who listens before he speaks, and every recommendation he gave was **100% tailored to my business.**",
     photo: 'images/gabby.jpg',
     tags: ['wall', 'strategy'],
     status: 'live',
@@ -109,7 +109,7 @@ window.MBM_TESTIMONIALS = [
   {
     id: 'kieren',
     name: 'Kieren',
-    quote: 'He did a **thorough teardown of our welcome sequence** and provided actionable tips that helped improve our click-through rate.',
+    quote: 'He did a thorough teardown of our welcome sequence and provided actionable tips that **helped improve our click-through rate.**',
     photo: 'images/kieren.jpg',
     tags: ['wall', 'strategy'],
     status: 'live',
@@ -119,6 +119,7 @@ window.MBM_TESTIMONIALS = [
     id: 'gemma',
     name: 'Gemma Coles',
     role: 'Commercial Director, Behind Login',
+    photo: 'images/gemma-coles.jpg',
     quote: 'Chris has a real depth of knowledge about newsletters, the platforms behind them and the impact they can deliver. He took the time to understand where we were as a business, then gave us clear, actionable ideas for making our regular comms more useful – not just improving engagement, but **building relationships with the people we want to work with.** We covered all the practical and tactical aspects of a successful platform migration, and got a clear strategy on where we can take our newsletter.',
     tags: ['wall', 'b2b'],
     status: 'live',
@@ -194,16 +195,17 @@ window.MBM_TESTIMONIALS = [
     status: 'live',
     source: 'Christian Fleck, approved 9 Oct 2026; "very" removed by Chris 10 Dec 2026'
   },
-  // ---- Waiting on wording (hidden until status is "live") ----------------
+  // ---- Waiting on the client's OK (hidden until status is "live") -------
 
   {
     id: 'ned',
     name: 'Ned Phillips',
-    role: 'PLACEHOLDER role',
-    quote: 'PLACEHOLDER. Quote from his emails goes here.',
-    tags: ['wall', 'strategy'],
+    role: 'Founder, The Sales Movement',
+    quote: "Working with Chris is like going behind the magician's curtain. **This is really what I needed.**",
+    photo: 'images/ned-phillips.jpg',
+    tags: ['wall', 'b2b'],
     status: 'draft',
-    source: 'email to Chris'
+    source: 'his email and call, Nov 2026; wording approved by Chris 10 Dec 2026. Hidden until Ned agrees.'
   }
 
 ];
