@@ -84,7 +84,7 @@ window.MBM_TESTIMONIALS = [
   {
     id: 'gina',
     name: 'Gina Sapién',
-    role: 'Founder & LinkedIn Creator',
+    role: 'Founder & LinkedIn Creator | 92k followers',
     photo: 'images/gina-sapien.jpg',
     quote: 'After working with Chris **my subscribers grew in their hundreds**, my click rate & open rate also dramatically increased.',
     tags: ['wall', 'strategy', 'creator'],
