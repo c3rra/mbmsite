@@ -1687,6 +1687,31 @@ body::before {
     margin-bottom: 2rem;
 }
 
+/* Hero badge row: the dates badge plus the hand-updated seat count. */
+.mastery-hero-badges .mastery-scarcity-badge {
+    margin-bottom: 0;
+}
+
+.mastery-hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 2rem;
+}
+
+.mastery-seats-pill {
+    display: inline-block;
+    background: #ffffff;
+    color: #c2410c;
+    padding: 0.6rem 1.25rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    box-shadow: 0 4px 14px rgba(28, 31, 38, 0.1);
+}
+
 .mastery-hero h1 {
     font-size: 3.5rem;
     font-weight: 700;
@@ -3021,7 +3046,8 @@ body::before {
         font-size: 2rem;
     }
 
-    .mastery-scarcity-badge {
+    .mastery-scarcity-badge,
+    .mastery-seats-pill {
         font-size: 0.8rem;
         padding: 0.5rem 1rem;
     }
