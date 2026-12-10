@@ -34,7 +34,7 @@ window.MBM_TESTIMONIALS = [
   {
     id: 'michelle',
     name: 'Michelle Coulson',
-    role: 'Founder | 100k following',
+    role: 'Founder | 100k followers',
     quote: 'He is so thorough in his work and truly **goes above and beyond** what you think email involves.',
     photo: 'images/michelle-coulson.jpg',
     tags: ['wall', 'strategy', 'creator'],
