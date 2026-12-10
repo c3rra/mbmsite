@@ -114,14 +114,6 @@
             transform: rotate(-1.2deg);
         }
 
-        /* Marker-pen highlight that survives wrapping onto two lines on a phone. */
-        .li-mark {
-            background: linear-gradient(180deg, transparent 58%, rgba(247, 180, 13, 0.75) 58%);
-            padding: 0 0.12em;
-            -webkit-box-decoration-break: clone;
-            box-decoration-break: clone;
-        }
-
         /* Route cards: the two primary choices. */
         .li-route {
             display: block;
@@ -145,7 +137,7 @@
             box-shadow: 0 12px 32px rgba(247, 180, 13, 0.35);
         }
 
-        /* Featured card (the Power Hour): solid yellow edge and a soft pulsing glow,
+        /* Featured card (the Newsletter Mastery Program): solid yellow edge and a soft pulsing glow,
            so it reads as the headline offer rather than one route among several. */
         .li-route.li-featured {
             background: linear-gradient(135deg, #f7b40d, #ffc944);
@@ -165,6 +157,31 @@
         @keyframes li-glow {
             0%, 100% { box-shadow: 0 0 0 3px rgba(240, 140, 0, 0.3), 0 0 26px rgba(240, 140, 0, 0.55); }
             50%      { box-shadow: 0 0 0 5px rgba(240, 140, 0, 0.45), 0 0 48px rgba(240, 140, 0, 0.9); }
+        }
+
+        /* Start date and seat count on the featured card: dark pills so they pop off the yellow. */
+        .li-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin-bottom: 0.65rem;
+        }
+
+        .li-pill {
+            display: inline-block;
+            padding: 0.25rem 0.65rem;
+            border-radius: 999px;
+            background: #1c1f26;
+            color: #ffffff;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            white-space: nowrap;
+        }
+
+        .li-pill-hot {
+            background: #ffffff;
+            color: #c2410c;
         }
 
         .li-route-title {
@@ -324,39 +341,6 @@
             margin-top: 1rem;
         }
 
-        /* NMP: a quieter third option, collapsed until asked for. */
-        .li-nmp-menu {
-            margin-top: 1rem;
-        }
-
-        .li-nmp-menu .li-route-title {
-            font-size: 1.05rem;
-        }
-
-        .li-nmp-hook {
-            font-size: 1.2rem;
-            font-weight: 700;
-            line-height: 1.35;
-            text-wrap: balance;
-        }
-
-        .li-nmp-sub {
-            margin-top: 0.5rem;
-            font-size: 0.95rem;
-            color: #4a4e57;
-        }
-
-        /* Chris's /// paragraph break between the two NMP lines. */
-        .li-nmp-sub + .li-nmp-sub {
-            margin-top: 0.9rem;
-        }
-
-        .li-nmp-btn {
-            margin-top: 1rem;
-            padding: 0.8rem 1.4rem;
-            border-radius: 10px;
-        }
-
         /* The shortcut to a call. Dark, so it stands off the yellow end of the gradient. */
         .li-call-lead {
             margin-top: 1.75rem;
@@ -423,7 +407,22 @@
         <h1 class="li-intro"><span class="li-marker">You clicked!</span></h1>
         <p class="li-intro-sub">LinkedIn is fun, but here's where the party's at.</p>
 
-        <a class="li-route li-featured" href="https://calendar.app.google/K6DLYnVCVL3SimVC7">
+        <!-- Featured: the Newsletter Mastery Program (Cohort 3, 1 to 26 Feb 2027).
+             The seat count is typed by hand: update "3 seats left" as seats sell,
+             and swap this card back out once the cohort starts on 1 Feb. -->
+        <a class="li-route li-featured" href="https://madbananamedia.com/newslettermasteryprogram?utm_source=linkedin&amp;utm_medium=profile&amp;utm_content=nmp-featured">
+            <span class="li-pills">
+                <span class="li-pill">🗓️ Starts 1 Feb</span>
+                <span class="li-pill li-pill-hot">🔥 Only 3 seats left</span>
+            </span>
+            <span class="li-route-title">
+                Join the Newsletter Mastery Program
+                <svg class="li-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6l-6 6"/></svg>
+            </span>
+            <span class="li-route-sub">The 4-week live cohort to make your newsletter (serious) money.<br>Our guidance, your implementation.</span>
+        </a>
+
+        <a class="li-route" href="https://calendar.app.google/K6DLYnVCVL3SimVC7">
             <span class="li-route-title">
                 Book a Newsletter Power Hour
                 <svg class="li-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6l-6 6"/></svg>
@@ -516,22 +515,6 @@
                 </ul>
             </div>
         </div>
-
-        <details class="li-menu li-nmp-menu">
-            <summary class="li-route">
-                <span class="li-route-title">
-                    Heard about the Newsletter Mastery Program? 😎
-                    <svg class="li-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6l6 -6"/></svg>
-                </span>
-            </summary>
-
-            <div class="li-menu-body li-nmp-body">
-                <p class="li-nmp-hook">What if your newsletter made <span class="li-mark">(serious) money?</span></p>
-                <p class="li-nmp-sub">The 4-week live online cohort to transform your newsletter.</p>
-                <p class="li-nmp-sub">Our guidance, your implementation, true newsletter mastery.</p>
-                <a class="btn li-nmp-btn" href="https://madbananamedia.com/newslettermasteryprogram?utm_source=linkedin&amp;utm_medium=profile&amp;utm_content=nmp">Find out more</a>
-            </div>
-        </details>
 
         <p class="li-call-lead">Or skip all that.</p>
         <a class="btn btn-large li-call" href="https://cal.com/mad-banana-media-ojblzk/1-2-1?utm_source=linkedin&amp;utm_medium=profile&amp;utm_content=book-a-call">Get my help</a>
