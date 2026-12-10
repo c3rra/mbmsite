@@ -82,14 +82,6 @@ window.MBM_TESTIMONIALS = [
     source: 'mbm-landers case-studies.md, reworded with Robin\'s permission (Aug 2026)'
   },
   {
-    id: 'steve',
-    name: 'Steve',
-    quote: "I found my strategy call with Chris genuinely helpful. It was **packed with practical insights I can start applying straight away.**",
-    tags: ['wall', 'strategy'],
-    status: 'live',
-    source: 'testimonial.to wall'
-  },
-  {
     id: 'gina',
     name: 'Gina Sapién',
     quote: 'After working with Chris **my subscribers grew in their hundreds**, my click rate & open rate also dramatically increased.',
@@ -195,8 +187,6 @@ window.MBM_TESTIMONIALS = [
     status: 'live',
     source: 'Christian Fleck, approved 9 Oct 2026; "very" removed by Chris 10 Dec 2026'
   },
-  // ---- Waiting on the client's OK (hidden until status is "live") -------
-
   {
     id: 'ned',
     name: 'Ned Phillips',
@@ -204,8 +194,8 @@ window.MBM_TESTIMONIALS = [
     quote: "Working with Chris is like going behind the magician's curtain. **This is really what I needed.**",
     photo: 'images/ned-phillips.jpg',
     tags: ['wall', 'b2b'],
-    status: 'draft',
-    source: 'his email and call, Nov 2026; wording approved by Chris 10 Dec 2026. Hidden until Ned agrees.'
+    status: 'live',
+    source: 'his email and call, Nov 2026; wording approved by Chris 10 Dec 2026, cleared to publish'
   }
 
 ];
