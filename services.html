@@ -23,7 +23,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261003h">
+    <link rel="stylesheet" href="styles.css?v=20261210a">
     <link rel="icon" type="image/png" href="/favicon.png">
 
 </head>
@@ -229,12 +229,28 @@
                     <p class="case-study-row-quote">"After 8 years in the field, it's the first time we really know our audience."</p>
                 </div>
 
+                <div class="case-study-row">
+                    <div class="case-study-row-person">
+                        <img src="images/christian-fleck.jpg" alt="Christian Fleck" class="case-study-avatar">
+                        <div class="testimonial-name">Christian Fleck</div>
+                        <div class="testimonial-role">Creator, Podcaster, Multiple Founder</div>
+                    </div>
+                    <div class="case-study-row-body">
+                        <p class="case-study-situation">8,000+ LinkedIn followers and 1,500+ posts, with the newsletter treated as the fifth wheel.</p>
+                        <ul class="case-study-list">
+                            <li>Saw that <strong>followers don't mean reach</strong>, and made the newsletter <strong>a vital part of the business</strong></li>
+                            <li>A brand newsletter set up with <strong>a value proposition that works</strong> and a regular rhythm</li>
+                            <li>A new creator brand's newsletter <strong>built from scratch three weeks after launch</strong></li>
+                            <li><strong>60 signups and climbing</strong> within weeks of launch, and before the flow is optimised</li>
+                        </ul>
+                    </div>
+                    <p class="case-study-row-quote">"I feel like this investment and this work still ripples out."</p>
+                </div>
+
             </div>
 
-            <!-- B2B quote card: Gemma Coles, Behind Login. Source: her email, 19 Nov 2026. Bank entry in mbm-landers/case-studies.md -->
-            <div class="nmp-testimonial-card fade-in" style="max-width: 820px; margin: 2.5rem auto 0;">
-                <p class="nmp-quote-text">"Chris has a real depth of knowledge about newsletters, the platforms behind them and the impact they can deliver. He took the time to understand where we were as a business, then gave us clear, actionable ideas for making our regular comms more useful &ndash; not just improving engagement, but <b>building relationships with the people we want to work with.</b> We covered all the practical and tactical aspects of a successful platform migration, and got a clear strategy on where we can take our newsletter." <span class="nmp-byline"><br>~ Gemma Coles, <span class="nmp-byline-role">Commercial Director, Behind Login</span></span></p>
-            </div>
+            <!-- B2B quote card: Gemma Coles, from testimonials/data.js -->
+            <div data-testimonials data-ids="gemma" style="max-width: 820px; margin: 2.5rem auto 0;"></div>
         </div>
     </section>
 
@@ -264,7 +280,6 @@
                 <div class="footer-links">
                     <p><a href="https://linkedin.com/in/chriscerra" target="_blank">LinkedIn</a></p>
                     <p><a href="https://cal.com/mad-banana-media-ojblzk/1-2-1" target="_blank">Let's Chat</a></p>
-                    <p><a href="https://testimonial.to/newsletters/love/all" target="_blank">Wall of Love</a></p>
                     <p><a href="https://madbananamedia.com/partners">Partnerships</a></p>
                     <p><a href="https://remotebase.co/publications" target="_blank">Publications</a></p>
                     <p><a href="https://madbananamedia.com/team">Team</a></p>
@@ -286,6 +301,8 @@
         </div>
     </footer>
 
+    <script src="testimonials/data.js"></script>
+    <script src="testimonials/testimonials.js"></script>
     <script src="script.js"></script>
     <script src="consent.js"></script>
 </body>

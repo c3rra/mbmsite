@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261201a">
+    <link rel="stylesheet" href="styles.css?v=20261210a">
     <link rel="icon" type="image/png" href="/favicon.png">
 </head>
 <body data-gtm="GTM-TBKWRFGD">
@@ -135,14 +135,8 @@
     <section class="mastery-solution">
         <div class="mastery-container fade-in">
             <h2 class="mastery-section-title">Yes, Really.</h2>
-            <div class="nmp-testimonials-grid" style="width: 100%; margin: 0 auto;">
-                <div class="nmp-testimonial-card" style="text-align: center;">
-                    <p class="nmp-quote-text">"Within just <b>the first week, you'll realise the amount of value</b> you're going to get from NMP. <b>It's going to unlock ideas you didn't even know existed.</b>" <span class="nmp-byline">~ Ryan</span></p>
-                </div>
-                <div class="nmp-testimonial-card" style="text-align: center;">
-                    <p class="nmp-quote-text">"During NMP, <b>I landed a paid sponsorship.</b>" <span class="nmp-byline">~ Josefine</span></p>
-                </div>
-            </div>
+            <!-- From testimonials/data.js -->
+            <div class="nmp-testimonials-grid" style="width: 100%; margin: 0 auto;" data-testimonials data-ids="ryan,josefine" data-align="center"></div>
             <br>
             <div style="text-align: center;">
                 <br>
@@ -407,35 +401,12 @@
             <!-- </1><h2 class="mastery-section-title">Is It Worth It?</h2> -->
             <p class="nmp-alumni-stat" style="font-size: xx-large;">100% of participants say NMP EXCEEDS expectations.</p>
 
-            <!-- NMP Alumni Testimonials -->
-            <div class="nmp-testimonials-grid" style="width: 100%; margin: 0 auto;">
-
-                <div class="nmp-testimonial-card">
-                    <p class="nmp-quote-text">"Within just the first week, you'll realise the amount of value you're going to get from NMP. It's going to <b>unlock ideas you didn't even know existed.</b>" <span class="nmp-byline"><br>~ Ryan</span></p>
-                </div>
-
-                <div class="nmp-testimonial-card">
-                    <p class="nmp-quote-text">"During NMP, <b>I landed a paid sponsorship.</b>" <span class="nmp-byline"><br>~ Josefine</span></p>
-                </div>
-
-                <div class="nmp-testimonial-card">
-                    <p class="nmp-quote-text">"We'd learned about email on some other courses, but <b>NMP showed us why a lot of what we'd been doing wasn't actually working</b>. It's a completely different approach, and <b>we're leaving with zero questions</b> for the first time." <span class="nmp-byline"><br>~ Sara</span></p>
-                </div>
-
-                <div class="nmp-testimonial-card">
-                    <p class="nmp-quote-text">"It isn't just the newsletter learnings, the <b>discussions and networking are just as valuable.</b>" <span class="nmp-byline"><br>~ Dan</span></p>
-                </div>
-
-                <div class="nmp-testimonial-card">
-                    <p class="nmp-quote-text">"I went in without a monetised newsletter and came out without significant revenue either, <b>and I still think it was more than worth it. I'm a lot more prepared to monetise now, and I'm putting together a much better product than I was before.</b>" <span class="nmp-byline"><br>~ Caroline</span></p>
-                </div>
+            <!-- NMP Alumni Testimonials: from testimonials/data.js (tag "nmp") -->
+            <div class="nmp-testimonials-grid" style="width: 100%; margin: 0 auto;" data-testimonials data-tag="nmp"></div>
                 <div style="text-align: center;">
                     <br>
                     <a href="https://buy.stripe.com/4gM3cuety6kabJwaVzaR204" class="btn aboutbtn btn-large" data-nmp-cta data-nmp-cta-closed="Join The Waitlist →">Join The Program →</a>
                 </div>
-
-
-            </div>
 
             <!-- testimonial.to embed — commented out, swap back in if needed -->
             <!--
@@ -756,6 +727,8 @@
         })();
     </script>
 
+    <script src="testimonials/data.js"></script>
+    <script src="testimonials/testimonials.js"></script>
     <script src="consent.js"></script>
 </body>
 </html>

@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20261003h">
+    <link rel="stylesheet" href="styles.css?v=20261210a">
     <link rel="icon" type="image/png" href="/favicon.png">
 </head>
 <body>
@@ -47,29 +47,8 @@
                 <h3>Feeling A Little Unsure?</h3>
                 <p class="nmp-alumni-stat"><b>100%</b> of NMP participants say <b>the program EXCEEDED expectations.</b></p>
 
-                <div class="nmp-testimonials-grid">
-
-                    <div class="nmp-testimonial-card">
-                        <p class="nmp-quote-text">"Within just the first week, you'll realise the amount of value you're going to get from NMP.  It's going to <b>unlock ideas you didn't even know existed.</b>" <span class="nmp-byline">~ Ryan</span></p>
-                    </div>
-
-                    <div class="nmp-testimonial-card">
-                        <p class="nmp-quote-text">"During NMP, <b>I landed a paid sponsorship.</b>" <span class="nmp-byline">~ Josefine</span></p>
-                    </div>
-
-                    <div class="nmp-testimonial-card">
-                        <p class="nmp-quote-text">"We'd learned about email on some other courses, but <b>NMP showed us why a lot of what we'd been doing wasn't actually working</b>. It's a completely different approach, and <b>we're leaving with zero questions</b> for the first time." <span class="nmp-byline">~ Sara</span></p>
-                    </div>
-
-                    <div class="nmp-testimonial-card">
-                        <p class="nmp-quote-text">"It isn't just the newsletter learnings, the <b>discussions and networking are just as valuable.</b>" <span class="nmp-byline">~ Dan</span></p>
-                    </div>
-
-                    <div class="nmp-testimonial-card">
-                        <p class="nmp-quote-text">"I went in without a monetised newsletter and came out without significant revenue either, and I still think it was more than worth it! <b>I'm a lot more prepared to monetise now</b>, and <b>I'm putting together a much better product</b> than I was before." <span class="nmp-byline">~ Caroline</span></p>
-                    </div>
-
-                </div>
+                <!-- From testimonials/data.js (tag "nmp") -->
+                <div class="nmp-testimonials-grid" data-testimonials data-tag="nmp"></div>
             </div>
 
             <div>
@@ -123,6 +102,8 @@
         </div>
     </footer>
 
+    <script src="testimonials/data.js"></script>
+    <script src="testimonials/testimonials.js"></script>
     <script src="script.js"></script>
     <script src="consent.js"></script>
 </body>
