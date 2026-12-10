@@ -126,7 +126,7 @@ window.MBM_TESTIMONIALS = [
     name: 'Christian',
     role: 'Podcaster, Creator, Entrepreneur',
     quote: 'Chris really goes above and beyond. He thinks one step further. **He sends another resource unasked. He gives input unasked.**',
-    tags: ['wall', 'strategy', 'creator'],
+    tags: ['strategy', 'creator'],
     status: 'live',
     source: 'team.html'
   },
@@ -174,17 +174,20 @@ window.MBM_TESTIMONIALS = [
     source: 'newslettermasteryprogram.html'
   },
 
-  // ---- Waiting on wording (hidden until status is "live") ----------------
+  // ---- Christian Fleck (NMP client) ----------------------------------------
 
   {
     id: 'christian-fleck',
     name: 'Christian Fleck',
-    role: 'PLACEHOLDER role',
-    quote: 'PLACEHOLDER. Cleaned-up quote from his voice notes goes here.',
-    tags: ['wall', 'strategy', 'creator'],
-    status: 'draft',
-    source: 'voice notes to Chris'
+    role: 'Podcaster, Creator, Entrepreneur',
+    quote: "I was very sceptical at first. I was thinking of creating an AI, training it and telling it to show me what to do. **But it doesn't have taste. If you want to stand out, you have to have taste.** We started to create a newsletter value proposition from scratch, implemented it, and **immediately drove signups.**",
+    // photo: 'images/christian-fleck.jpg',  (approved; add once the file is in /images)
+    tags: ['wall', 'nmp', 'creator'],
+    status: 'live',
+    source: 'approved by Christian, 9 Oct 2026 (mbm-landers case-studies.md)'
   },
+  // ---- Waiting on wording (hidden until status is "live") ----------------
+
   {
     id: 'ned',
     name: 'Ned Phillips',
