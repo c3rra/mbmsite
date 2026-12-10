@@ -84,6 +84,7 @@ window.MBM_TESTIMONIALS = [
   {
     id: 'gina',
     name: 'Gina Sapién',
+    photo: 'images/gina-sapien.jpg',
     quote: 'After working with Chris **my subscribers grew in their hundreds**, my click rate & open rate also dramatically increased.',
     tags: ['wall', 'strategy', 'creator'],
     status: 'live',
